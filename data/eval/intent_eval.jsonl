@@ -1,0 +1,12 @@
+{"query":"我买的衣服不合适，能退吗","intent":"refund","slots":{"reason":"不合适"}}
+{"query":"超过7天还能退款吗","intent":"refund","slots":{"time":"超过7天"}}
+{"query":"退款多久到账","intent":"refund","slots":{"topic":"到账时间"}}
+{"query":"订单已经发货了怎么退","intent":"refund","slots":{"order_status":"已发货"}}
+{"query":"200元以内的蓝牙耳机哪个好","intent":"recommendation","slots":{"budget":200,"category":"蓝牙耳机"}}
+{"query":"送女朋友生日礼物有什么推荐","intent":"recommendation","slots":{"target_user":"女朋友","scene":"生日礼物"}}
+{"query":"敏感肌适合哪款面霜","intent":"recommendation","slots":{"skin":"敏感肌","category":"面霜"}}
+{"query":"你们物流太慢了我要投诉","intent":"complaint","slots":{"topic":"物流"}}
+{"query":"客服一直不处理太差劲了","intent":"complaint","slots":{"topic":"客服处理"}}
+{"query":"再不给处理我就举报","intent":"complaint","slots":{"risk":"举报"}}
+{"query":"你好在吗","intent":"smalltalk","slots":{}}
+{"query":"帮我看一下这个问题","intent":"unknown","slots":{}}

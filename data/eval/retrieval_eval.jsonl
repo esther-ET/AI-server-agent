@@ -1,0 +1,8 @@
+{"query":"签收8天了衣服还能退吗","expected_doc_ids":["refund_over_7d","refund_7d_no_reason"],"scene":"refund"}
+{"query":"发货之后不想要了怎么退款","expected_doc_ids":["refund_shipped_order"],"scene":"refund"}
+{"query":"退款什么时候到账","expected_doc_ids":["refund_arrival_time"],"scene":"refund"}
+{"query":"物流太慢我要投诉","expected_doc_ids":["complaint_logistics_delay"],"scene":"complaint"}
+{"query":"售后一直不给处理我要举报","expected_doc_ids":["complaint_after_sales_dispute"],"scene":"complaint"}
+{"query":"200元以内通勤蓝牙耳机","expected_doc_ids":["p_earphone_001"],"scene":"recommendation"}
+{"query":"给女朋友送生日礼物","expected_doc_ids":["p_gift_001"],"scene":"recommendation"}
+{"query":"敏感肌保湿面霜","expected_doc_ids":["p_skincare_001"],"scene":"recommendation"}

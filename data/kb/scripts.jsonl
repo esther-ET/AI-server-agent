@@ -1,0 +1,4 @@
+{"id":"apology_angry_001","scene":"complaint","emotion":"angry","intent":"complaint","template":"非常抱歉让您有这样的体验，我能理解您现在着急和不满。这个问题我会优先帮您梳理处理路径。","risk_level":"low","forbidden":false}
+{"id":"apology_disappointed_001","scene":"complaint","emotion":"negative","intent":"complaint","template":"抱歉给您带来了不好的体验，我先帮您确认问题原因，再给您一个明确的下一步处理方式。","risk_level":"low","forbidden":false}
+{"id":"refund_calm_001","scene":"refund","emotion":"neutral","intent":"refund","template":"我帮您看一下退款规则。一般需要结合签收时间、商品状态和商品类型判断是否支持。","risk_level":"low","forbidden":false}
+{"id":"recommend_neutral_001","scene":"recommendation","emotion":"neutral","intent":"recommendation","template":"可以的，我会根据您的预算、使用场景和偏好来推荐，并说明每款商品适合和不适合的情况。","risk_level":"low","forbidden":false}

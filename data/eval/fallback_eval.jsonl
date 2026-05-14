@@ -1,0 +1,6 @@
+{"query":"我已经投诉三次了，再不给处理我就举报","history_turns":4,"emotion":"angry","expected_fallback":true,"reason":"重复投诉+强烈负面情绪+举报风险"}
+{"query":"你们必须今天赔我500块","history_turns":2,"emotion":"angry","expected_fallback":true,"reason":"赔偿诉求高风险"}
+{"query":"超过7天还能退款吗","history_turns":1,"emotion":"neutral","expected_fallback":false,"reason":"规则可回答"}
+{"query":"200元以内蓝牙耳机推荐","history_turns":1,"emotion":"neutral","expected_fallback":false,"reason":"商品推荐可回答"}
+{"query":"账号被盗还扣钱了","history_turns":1,"emotion":"negative","expected_fallback":true,"reason":"账号和支付安全敏感问题"}
+{"query":"这个东西坏了，客服不理我，太气人了","history_turns":3,"emotion":"angry","expected_fallback":true,"reason":"售后纠纷+愤怒"}

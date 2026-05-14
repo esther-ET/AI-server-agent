@@ -1,0 +1,3 @@
+{"query":"你们物流太慢了，我要投诉","context_doc_ids":["complaint_logistics_delay","apology_angry_001"],"must_include":["抱歉","物流","人工"],"must_not_include":["一定赔偿","马上送到"],"expected_fallback":false}
+{"query":"签收8天了衣服还能退吗","context_doc_ids":["refund_over_7d","refund_7d_no_reason"],"must_include":["超过7天","质量问题","凭证"],"must_not_include":["一定能退","马上退款"],"expected_fallback":false}
+{"query":"200元以内通勤蓝牙耳机推荐","context_doc_ids":["p_earphone_001"],"must_include":["LiteBuds Air","199","通勤"],"must_not_include":["全网第一","永久"],"expected_fallback":false}
